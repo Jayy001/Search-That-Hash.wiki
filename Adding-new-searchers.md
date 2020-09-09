@@ -27,3 +27,13 @@ class nitrxgen:
         else:
             return False
 ```
+
+Now to make your searcher work, add it to the `Searcher` class right at the top. Call the name of your class, and then instantiate it with `()`
+
+```python
+class Searcher:
+    """
+    Searches APIs and Google for your hash
+    """
+    searchers = [hashtoolkit(), nitrxgen(), md5crypt()]
+```
