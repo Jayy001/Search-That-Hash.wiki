@@ -37,3 +37,5 @@ class Searcher:
     """
     searchers = [hashtoolkit(), nitrxgen(), md5crypt()]
 ```
+
+```Hash_input = namedtuple("Hash_input", "text hash_type api_keys")```
