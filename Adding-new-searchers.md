@@ -49,7 +49,7 @@ Now to make your searcher work, go to this file:
 
 https://github.com/HashPals/HashSearch/blob/main/search_that_hash/cracker/cracking.py
 
-and add <name>() to the `self.searchers_online` list.
+and add `<name()>` to the `self.searchers_online` list.
 
 
 Congrats, you have now added your searcher to sth!
