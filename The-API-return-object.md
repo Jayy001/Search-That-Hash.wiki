@@ -35,5 +35,5 @@ The bad side of this is that it takes a lot longer as it searches every site, th
 this reduces the time dramatically and only takes 1~2 seconds :)
 
 # Fast vs Normal
-* Fast does not return hash types
+* Fast does not return hash types (but when it's used in the CLI it does). This is a feature that we're working on.
 * Normal searches every API and returns hash types.
