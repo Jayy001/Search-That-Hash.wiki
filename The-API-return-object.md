@@ -37,3 +37,6 @@ this reduces the time dramatically and only takes 1~2 seconds :)
 # Fast vs Normal
 * Fast does not return hash types (but when it's used in the CLI it does). This is a feature that we're working on.
 * Normal searches every API and returns hash types.
+
+* Fast - Returns hash type and plaintext. The second an API returns True for the found hash, it stops all API calls and returns it (so it's physically fast)
+* Not-fast - Returns hash type and plaintext. Goes through every single API and returns the plaintext at the end, does not stop prematurely. This might be so the company can see if their API key is working for a server, or for people to test if their newly added API works :slight_smile:
