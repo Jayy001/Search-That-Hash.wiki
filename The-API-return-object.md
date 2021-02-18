@@ -1,4 +1,4 @@
-The API returns this:
+The normal greppable API returns this:
 
 ```
 
@@ -27,3 +27,9 @@ The key of the JSON object is the hash itself. If the hash did not crack it will
 ```
 
 Otherwise it will return a dictionary containing the hash_type and the plaintext. As well as the possible hash types.
+
+The bad side of this is that it takes a lot longer as it searches every site, this is what the "fast" API mode is for. As soon as it finds the plaintext it returns it as :
+
+```{hash:plaintext}```
+
+this reduces the time dramatically and only takes 1~2 seconds :)
