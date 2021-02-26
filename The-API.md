@@ -8,7 +8,7 @@ And then use it like:
 
 ```py
 hashes = ["5d41402abc4b2a76b9719d911017c592"]
-x = api.return_as_json(hashes)
+x = api.return_as_fast_json(hashes)
 ```
 
 You can also use fast mode for the API:
