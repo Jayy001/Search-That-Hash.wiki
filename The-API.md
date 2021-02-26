@@ -1,3 +1,16 @@
+Import the API with:
+
+```py
+from search_that_hash import api
+```
+
+And then use it like:
+
+```py
+hashes = ["5d41402abc4b2a76b9719d911017c592"]
+x = api.return_as_json(hashes)
+```
+
 The normal greppable API returns this:
 
 ```
