@@ -8,6 +8,6 @@
 * Md5_addr - http://md5.my-addr.com
 * Md5_grom - https://md5.gromweb.com
 * Sha1_grom - https://sha1.gromweb.com
-* Opcrack - https://www.objectif-securite.ch/en/ophcrack [Under Repair]
+* Opcrack - https://www.objectif-securite.ch/en/ophcrack
 * hashdecryption - https://hashdecryption.com
 * Search-That-Hash - We have our own custom API for hash lookups
