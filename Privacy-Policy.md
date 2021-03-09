@@ -14,3 +14,7 @@ What we store:
 That's it. 
 
 To turn this off, use offline mode `--offline`.
+
+We use multiple other APIs and cannot guarantee their privacy or ascertain their privacy policies are similar to ours.
+
+Do not use this tool on sensitive data.
